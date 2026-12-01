@@ -1,6 +1,6 @@
 # Energy-Aware Data Cleaning Pipelines for Machine Learning
 
-**PS26 - Sustainable Data | Group SD-A-05**
+**PS26 - Sustainable Data**
 University of Europe for Applied Sciences
 
 ## Pipeline Versions
@@ -17,6 +17,3 @@ Python 3.10, Google Colab, pandas, scikit-learn, CodeCarbon, tracemalloc, joblib
 ## Dataset
 NYC Yellow Taxi Trip Records - January 2023
 https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
-
-## Project Type
-Group project (team of 5), M.Sc. Data Science, University of Europe for Applied Sciences.
